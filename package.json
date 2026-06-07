@@ -1,0 +1,42 @@
+{
+  "name": "duvall-poc-ai-testing",
+  "version": "1.0.0",
+  "description": "AI-driven Playwright test automation using LLM + MCP + Markdown specifications",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:full": "npx playwright test && npm run allure:single",
+    "test:full:headed": "npx playwright test --headed && npm run allure:single",
+    "test:ui": "npx playwright test --ui",
+    "test:debug": "npx playwright test --debug",
+    "test:report": "npx playwright show-report",
+    "allure:generate": "npx allure generate allure-results --clean -o allure-report",
+    "allure:single": "npx allure generate allure-results --single-file --clean -o reports && mv reports/index.html reports/Davidduvall-Test-Report.html && echo 'Report saved to reports/Davidduvall-Test-Report.html'",
+    "allure:open": "npx allure open allure-report",
+    "allure:report": "npm run allure:generate && npm run allure:open",
+    "test:chromium": "npx playwright test --project=chromium",
+    "test:firefox": "npx playwright test --project=firefox",
+    "test:webkit": "npx playwright test --project=webkit",
+    "mcp:start": "npx @playwright/mcp@latest",
+    "mcp:headed": "npx @playwright/mcp@latest --headed",
+    "mcp:http": "npx @playwright/mcp@latest --port 8931",
+    "install:browsers": "npx playwright install --with-deps"
+  },
+  "devDependencies": {
+    "@playwright/mcp": "^0.0.68",
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.5.0",
+    "allure-commandline": "^2.38.1",
+    "allure-playwright": "^3.6.0",
+    "dotenv": "^17.3.1",
+    "openai": "^6.32.0",
+    "xlsx": "^0.18.5"
+  },
+  "keywords": [
+    "playwright",
+    "mcp",
+    "ai-testing",
+    "typescript",
+    "react"
+  ]
+}

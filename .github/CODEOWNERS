@@ -1,0 +1,17 @@
+# CODEOWNERS — defines who must review pull requests
+# Docs: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Default: you review everything
+*   @davidduvall-automate
+
+# Framework core — must be reviewed by you
+lib/helpers.ts              @davidduvall-automate
+lib/self-heal.ts            @davidduvall-automate
+lib/fixtures.ts             @davidduvall-automate
+lib/global-teardown.ts      @davidduvall-automate
+lib/utils/                  @davidduvall-automate
+lib/data/                   @davidduvall-automate
+playwright.config.ts        @davidduvall-automate
+
+# GitHub config and CI
+.github/                    @davidduvall-automate
